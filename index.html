@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Malla Reddy University | Home</title>
+  <link rel="stylesheet" href="navbar.css" />
+  <style>
+    body {
+      font-family: Arial, "Arial Black", "Arial Narrow", Verdana, sans-serif;
+      margin: 0;
+      background-color: #ffffff;
+      color: #002D72;
+    }
+    main {
+      padding: 40px 32px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.2em;
+      color: #002D72;
+    }
+    h2 {
+      font-size: 1.75rem;
+      color: #FFD600;
+      margin-top: 0;
+      margin-bottom: 1em;
+    }
+    h3 {
+      font-size: 1.5rem;
+      color: #0048BA;
+      margin-top: 2em;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    ul {
+      list-style: disc inside;
+      color: #002D72;
+      font-size: 1.1rem;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.5;
+    }
+
+    /* Navbar styles */
+    .navbar {
+      background-color: #0048BA;
+      padding: 10px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .navbar-logo img {
+      height: 50px;
+    }
+    .navbar-links {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0;
+      padding: 0;
+    }
+    .navbar-links li {
+      margin-left: 20px;
+    }
+    .navbar-links a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      padding: 8px 12px;
+      transition: background-color 0.3s ease;
+    }
+    .navbar-links a:hover,
+    .navbar-links .active {
+      background-color: #FFD600;
+      color: #0048BA;
+      border-radius: 4px;
+    }
+    .apply-btn {
+      background-color: #FFD600;
+      color: #0048BA;
+      border-radius: 4px;
+    } 
+    /* Added image styles */
+    .home-intro img {
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-logo">
+      <!-- Ensure mallareddy.jpg is in the same folder -->
+      <img src="mallareddy.jpg" alt="Malla Reddy University Logo" />
+    </div>
+    <ul class="navbar-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="admissions.html">Admissions</a></li>
+      <li><a href="placements.html">Placements</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="apply.html" class="apply-btn">Apply</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <section class="home-intro">
+      <!-- Added image below: Make sure mr1.jpeg is in the same folder -->
+      <img src="mr1.jpeg" alt="Malla Reddy University Campus" />
+      <h1>Welcome to Malla Reddy University</h1>
+      <h2>Empowering Future Innovators and Leaders</h2>
+      <p>
+        Malla Reddy University (MRU), Hyderabad, is a premier institution offering multidisciplinary programs in Engineering, Management, Sciences, Law, and more. Known for excellence in academics and a research-driven approach, MRU fosters innovation and career readiness in every student.
+      </p>
+      <p>
+        With world-class infrastructure, global collaborations, and a vibrant campus culture, MRU is committed to nurturing future-ready professionals and responsible global citizens.
+      </p>
+    </section>
+
+    <section class="about-details">
+      <h3>About Malla Reddy University</h3>
+      <p>
+        Established in 2020, Malla Reddy University is committed to fostering academic excellence, innovation, and social responsibility. Our diverse programs span undergraduate, postgraduate, and doctoral studies designed to equip students with critical thinking, technical expertise, and leadership skills.
+      </p>
+      <p>
+        Our faculty comprises experienced scholars and industry professionals dedicated to nurturing a collaborative and research-intensive environment. The university emphasizes hands-on learning through state-of-the-art labs, internships, and community projects.
+      </p>
+      <p>
+        Malla Reddy University also promotes sustainable development and ethical practices, encouraging students to contribute positively to society. We take pride in our strong alumni network and continuous global partnerships to broaden learning horizons.
+      </p>
+    </section>
+
+    <section class="home-highlights">
+      <h3>Key Highlights</h3>
+      <ul>
+        <li>NAAC Accredited with A+ Grade</li>
+        <li>Modern Campus with AI/ML Labs, Incubation Centers</li>
+        <li>Dedicated Career Services & Placement Cell</li>
+        <li>International Exchange Programs</li>
+        <li>Entrepreneurship & Innovation Support</li>
+      </ul>
+    </section>
+
+    <section class="home-events">
+      <h3>Upcoming Events</h3>
+      <ul>
+        <li>National Tech Fest – October 2025</li>
+        <li>Entrepreneurship Bootcamp – November 2025</li>
+        <li>Annual Cultural Fest – December 2025</li>
+        <li>Campus Recruitment Drive – January 2026</li>
+      </ul>
+    </section>
+
+    <section class="home-alumni">
+      <h3>Alumni Stories</h3>
+      <p>
+        Our alumni are global leaders and innovators across industries like tech, healthcare, research, and public service. Their journeys inspire and reflect MRU’s commitment to holistic education and excellence.
+      </p>
+    </section>
+  </main>
+
+</body>
+</html>

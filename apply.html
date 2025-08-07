@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Apply – Malla Reddy University</title>
+  <link rel="stylesheet" href="navbar.css" />
+  <style>
+    body {
+      font-family: Arial, "Arial Black", "Arial Narrow", Verdana, sans-serif;
+      margin: 0;
+      background-color: #ffffff;
+      color: #002D72;
+    }
+    main {
+      padding: 40px 32px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 2.5rem;
+      color: #002D72;
+      margin-bottom: 1em;
+      text-align: center;
+    }
+    form {
+      background-color: #f9f9f9;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 45, 114, 0.2);
+    }
+    label {
+      display: block;
+      margin-bottom: 0.3em;
+      font-weight: bold;
+      color: #0048BA;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 1.2em;
+      border: 1px solid #0048BA;
+      border-radius: 4px;
+      font-size: 1rem;
+      box-sizing: border-box;
+    }
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+    button {
+      background-color: #FFD600;
+      color: #0048BA;
+      border: none;
+      padding: 12px 20px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 4px;
+      width: 100%;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #e6c200;
+    }
+
+    /* Navbar styles */
+    .navbar {
+      background-color: #0048BA;
+      padding: 10px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .navbar-logo img {
+      height: 50px;
+    }
+    .navbar-links {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0;
+      padding: 0;
+    }
+    .navbar-links li {
+      margin-left: 20px;
+    }
+    .navbar-links a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      padding: 8px 12px;
+      transition: background-color 0.3s ease;
+    }
+    .navbar-links a:hover,
+    .navbar-links .active {
+      background-color: #FFD600;
+      color: #0048BA;
+      border-radius: 4px;
+    }
+    .apply-btn {
+      background-color: #FFD600;
+      color: #0048BA;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-logo">
+      <img src="mallareddy.jpg" alt="C:\Users\Sathwika Reddy\OneDrive\Desktop\mallareddy.jpg"/>
+    </div>
+    <ul class="navbar-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="admissions.html">Admissions</a></li>
+      <li><a href="placements.html">Placements</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="apply.html" class="active apply-btn">Apply</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <h1>Apply to Malla Reddy University</h1>
+    <form action="#" method="post" onsubmit="return validateForm()">
+      <label for="fullName">Full Name <span style="color:#FFD600">*</span></label>
+      <input type="text" id="fullName" name="fullName" placeholder="Your full name" required />
+
+      <label for="email">Email Address <span style="color:#FFD600">*</span></label>
+      <input type="email" id="email" name="email" placeholder="example@mail.com" required />
+
+      <label for="phone">Phone Number <span style="color:#FFD600">*</span></label>
+      <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required pattern="[0-9+\-\s]+" />
+
+      <label for="program">Program Applying For <span style="color:#FFD600">*</span></label>
+      <select id="program" name="program" required>
+        <option value="" disabled selected>Select a program</option>
+        <option value="btech">B.Tech Engineering</option>
+        <option value="mtech">M.Tech Engineering</option>
+        <option value="mba">MBA</option>
+        <option value="msc">M.Sc Sciences</option>
+        <option value="law">Law</option>
+      </select>
+
+      <label for="address">Address</label>
+      <textarea id="address" name="address" placeholder="Your mailing address"></textarea>
+
+      <button type="submit">Submit Application</button>
+    </form>
+  </main>
+
+  <script>
+    function validateForm() {
+      const fullName = document.getElementById('fullName').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const program = document.getElementById('program').value;
+
+      if (!fullName || !email || !phone || !program) {
+        alert('Please fill in all required fields.');
+        return false;
+      }
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(email)) {
+        alert('Please enter a valid email address.');
+        return false;
+      }
+      if (phone.length < 7) {
+        alert('Please enter a valid phone number.');
+        return false;
+      }
+      alert('Application submitted successfully!');
+      return true; 
+    }
+  </script>
+
+</body>
+</html>
